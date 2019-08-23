@@ -44,5 +44,5 @@ public Bitmap getVideoThumbnail(String filePath) {
 
 a.直接滚到底部`RE.editor.scrollIntoView(false)`
 b.滚到光标所在位置`window.getSelection().anchorNode.scrollIntoView({behavior: "smooth"})`客户端无效 这就很难受
-
+c.window.getSelection().anchorNode.scrollIntoView(false) 只有最后一行时候有效
 有空就更新
